@@ -1,5 +1,5 @@
 ﻿# 2026UTSPBO2
-Syafa <br>
+Muhammad Syafaqush Shubkhan <br>
 
 Tampilan aplikasi 
 
